@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Smart Alumni</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="auth-container">
+
+    <div class="auth-card">
+
+        <h1>🎓 Smart Alumni</h1>
+
+        <!-- TOGGLE -->
+        <div class="tabs">
+            <button onclick="showForm('login')" id="loginTab">Login</button>
+            <button onclick="showForm('register')" id="registerTab">Register</button>
+        </div>
+
+        <!-- LOGIN FORM -->
+        <div id="loginForm" class="form active">
+            <input id="loginEmail" placeholder="Email">
+            <input id="loginPassword" type="password" placeholder="Password">
+            <button onclick="login()">Login</button>
+        </div>
+
+        <!-- REGISTER FORM -->
+        <div id="registerForm" class="form">
+            <input id="name" placeholder="Full Name">
+            <input id="email" placeholder="Email">
+            <input id="password" type="password" placeholder="Password">
+            <input id="skills" placeholder="Skills">
+
+            <select id="role">
+                <option value="STUDENT">Student</option>
+                <option value="ALUMNI">Alumni</option>
+            </select>
+
+            <button onclick="register()">Register</button>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+<script>
+function showForm(type) {
+    document.getElementById("loginForm").classList.remove("active");
+    document.getElementById("registerForm").classList.remove("active");
+
+    document.getElementById(type + "Form").classList.add("active");
+}
+</script>
+
+</body>
+</html>

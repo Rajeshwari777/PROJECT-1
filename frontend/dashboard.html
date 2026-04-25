@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Smart Alumni Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <h2>🎓 Alumni</h2>
+
+        <button onclick="showSection('home')">Home</button>
+        <button onclick="showSection('users')">All Alumni</button>
+        <button onclick="showSection('search')">Search</button>
+        <button onclick="showSection('post')">Jobs/Events</button>
+        <button onclick="showSection('notify')">Notifications</button>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="main">
+
+        <!-- HOME -->
+        <div id="home" class="section">
+            <h2>Welcome 👋</h2>
+            <p id="userInfo"></p>
+        </div>
+
+        <!-- ALL USERS -->
+        <div id="users" class="section" style="display:none;">
+            <h2>All Alumni</h2>
+            <button onclick="loadUsers()">Load Alumni</button>
+            <div id="userList" class="grid"></div>
+        </div>
+
+        <!-- SEARCH -->
+        <div id="search" class="section" style="display:none;">
+            <h2>Search Alumni</h2>
+
+            <input id="skill" placeholder="Enter skill (Java)">
+            <button onclick="searchAlumni()">Search</button>
+
+            <div id="searchList" class="grid"></div>
+        </div>
+
+        <!-- POST JOB / EVENT -->
+        <div id="post" class="section" style="display:none;">
+            <h2>Post Job / Event</h2>
+
+            <input id="title" placeholder="Title">
+            <input id="description" placeholder="Description">
+
+            <select id="type">
+                <option value="JOB">Job</option>
+                <option value="EVENT">Event</option>
+            </select>
+
+            <input id="company" placeholder="Company">
+            <input id="location" placeholder="Location">
+
+            <button onclick="postJob()">Post</button>
+            <button onclick="loadPosts()">View Posts</button>
+
+            <div id="postList"></div>
+        </div>
+
+        <!-- NOTIFICATIONS -->
+        <div id="notify" class="section" style="display:none;">
+            <h2>Notifications</h2>
+            <button onclick="loadNotifications()">Load Notifications</button>
+            <div id="notificationList"></div>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

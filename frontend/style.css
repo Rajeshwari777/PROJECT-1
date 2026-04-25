@@ -1,0 +1,169 @@
+/* RESET */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f4f6f9;
+}
+
+/* =========================
+   DASHBOARD LAYOUT
+========================= */
+.container {
+    display: flex;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 220px;
+    background: #2c3e50;
+    color: white;
+    height: 100vh;
+    padding: 20px;
+    box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+}
+
+.sidebar h2 {
+    text-align: center;
+}
+
+.sidebar button {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    background: #34495e;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.sidebar button:hover {
+    background: #1abc9c;
+}
+
+/* MAIN */
+.main {
+    flex: 1;
+    padding: 20px;
+}
+
+.main h2 {
+    margin-bottom: 10px;
+}
+
+/* =========================
+   CARDS
+========================= */
+.card {
+    background: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+/* USER CARD */
+.user-card {
+    border-left: 5px solid #3498db;
+    transition: 0.3s;
+}
+
+.user-card:hover {
+    background: #f9fbfc;
+    transform: scale(1.02);
+}
+
+/* POST */
+.post {
+    border-left: 5px solid #27ae60;
+    background: #fdfefe;
+}
+
+/* NOTIFICATION */
+.notify {
+    border-left: 5px solid orange;
+    background: #fff8e6;
+}
+
+/* =========================
+   INPUTS & BUTTONS
+========================= */
+input, select {
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    width: 100%;
+    max-width: 250px;
+    transition: 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: #3498db;
+    outline: none;
+}
+
+button {
+    padding: 10px;
+    background: #3498db;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #2980b9;
+}
+
+/* =========================
+   LOGIN / REGISTER PAGE
+========================= */
+
+/* Center everything */
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Stack vertically */
+.box {
+    display: flex;
+    flex-direction: column;   /* 👈 FIXED VERTICAL */
+    gap: 20px;
+    align-items: center;
+}
+
+/* Auth cards */
+.auth-card {
+    width: 300px;
+    text-align: center;
+}
+
+/* =========================
+   ANIMATION
+========================= */
+.section {
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
